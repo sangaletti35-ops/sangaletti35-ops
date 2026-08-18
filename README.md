@@ -1,6 +1,6 @@
 ## Olá, eu sou o Mauricio Sangaletti 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas (SENAI)** que transforma o que aprende em projetos — um por semana, versionados aqui no GitHub.
+Estudante de **Análise e Desenvolvimento de Sistemas (SENAI).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mauricio-sangaletti-322610262)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sangaletti35@gmail.com)
