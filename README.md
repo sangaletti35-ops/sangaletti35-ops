@@ -1,35 +1,13 @@
-# 👋 Olá, eu sou Mauricio Sangaletti
+## Mauricio Sangaletti
 
-🎓 **Estudante de Desenvolvimento de Sistemas — SENAI**
-💻 Aprendendo, praticando e construindo projetos.
-🚀 Em busca da minha primeira oportunidade na área de tecnologia.
+Estudo Desenvolvimento de Sistemas no **SENAI** e busco minha primeira oportunidade como desenvolvedor. Tenho interesse em modelagem de dados e testes de software.
 
-### 🛠️ Atualmente estudando
+[LinkedIn](https://www.linkedin.com/in/mauricio-sangaletti-322610262/) · [sangaletti34@gmail.com](mailto:sangaletti34@gmail.com) · [Todos os repositórios](https://github.com/sangaletti35-ops?tab=repositories)
 
-* Java
-* Lógica de programação
-* Modelagem de sistemas
-* Banco de dados
-* Git & GitHub
-* Desenvolvimento de sistemas
+### Projetos em destaque
 
-### 📂 Projetos em destaque
+**[AgroCoop](https://github.com/sangaletti35-ops/AgroCoop)** · MySQL  
+Modelei uma cooperativa de suinocultura inspirada no Oeste catarinense. Escrevi [consultas SQL](https://github.com/sangaletti35-ops/AgroCoop/blob/main/sql/07_consultas_relacionamentos.sql) para identificar quem possui cada propriedade e comparar preços por cooperativa.
 
-| Projeto | Tecnologias | O que mostra |
-|---|---|---|
-| 🐷 [AgroCoop](https://github.com/sangaletti35-ops/AgroCoop) | brModelo Web · MySQL | Modelagem de uma cooperativa de suinocultura e consultas sobre cooperados, propriedades e preços de produtos |
-| ⚖️ [Calculadora de IMC](https://github.com/sangaletti35-ops/calculadora-imc) | HTML · CSS · JavaScript | Validação de altura e peso, tabela de faixas e testes com `node:test` |
-
-[Ver todos os repositórios →](https://github.com/sangaletti35-ops?tab=repositories)
-
-Meu objetivo é transformar **aprendizado em prática** e evoluir constantemente como desenvolvedor.
-
-### 📫 Contato
-
-📧 **[sangaletti34@gmail.com](mailto:sangaletti34@gmail.com)**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/mauricio-sangaletti-322610262/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/sangaletti35-ops)
-
-> **Aprender. Construir. Evoluir. 🚀**
-
+**[Calculadora de IMC](https://github.com/sangaletti35-ops/calculadora-imc)** · JavaScript, HTML e CSS  
+Separei o cálculo da interface para [testar as regras](https://github.com/sangaletti35-ops/calculadora-imc/blob/main/test/imc.test.js) sem abrir o navegador. Os testes verificam entradas inválidas e os limites de cada faixa de IMC.
