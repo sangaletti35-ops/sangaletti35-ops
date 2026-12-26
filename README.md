@@ -13,20 +13,14 @@
 * Git & GitHub
 * Desenvolvimento de sistemas
 
-### 📂 Projetos
-
-Aqui você encontrará meus projetos, exercícios e experimentos desenvolvidos durante minha formação.
+### 📂 Projetos em destaque
 
 | Projeto | Tecnologias | O que mostra |
 |---|---|---|
-| 🖥️ [Help Desk v2](https://github.com/sangaletti35-ops/Estudos-Portugol/tree/main/helpdesk-java) | Java · Maven · JUnit | Sistema de chamados em camadas, com login seguro, testes automatizados e integração contínua |
-| ⭕ [Jogo da Velha](https://github.com/sangaletti35-ops/jogo-da-velha) | Java · JUnit | Jogo no console com as regras separadas da interação e cobertas por testes |
-| 🧙 [Painel de Personagem RPG](https://github.com/sangaletti35-ops/aplicativos-java-swing) | Java · Swing · Maven | Interface gráfica com as regras de criação do personagem testadas fora da tela |
+| 🐷 [AgroCoop](https://github.com/sangaletti35-ops/AgroCoop) | brModelo Web · MySQL | Modelagem de uma cooperativa de suinocultura e consultas sobre cooperados, propriedades e preços de produtos |
 | ⚖️ [Calculadora de IMC](https://github.com/sangaletti35-ops/calculadora-imc) | HTML · CSS · JavaScript | Validação de altura e peso, tabela de faixas e testes com `node:test` |
-| 🧮 [Calculadora Code Start](https://github.com/sangaletti35-ops/calculadora-js) | HTML · CSS · JavaScript | Precedência das operações, porcentagem, uso pelo teclado e testes com `node:test` |
-| 📘 [Estudos em Portugol](https://github.com/sangaletti35-ops/Estudos-Portugol) | Portugol | Exercícios de lógica: condicionais, laços, matrizes e projetos práticos |
 
-Os projetos com testes rodam a suíte automaticamente no GitHub Actions.
+[Ver todos os repositórios →](https://github.com/sangaletti35-ops?tab=repositories)
 
 Meu objetivo é transformar **aprendizado em prática** e evoluir constantemente como desenvolvedor.
 
